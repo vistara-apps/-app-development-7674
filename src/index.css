@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: theme('colors.dark.border');
+  }
+  
+  body {
+    background-color: theme('colors.dark.bg');
+    color: theme('colors.dark.text');
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+}
+
+@layer components {
+  .transition-smooth {
+    transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .shadow-custom-sm {
+    box-shadow: 0 1px 2px 0 hsla(0,0%,0%,0.05);
+  }
+  
+  .shadow-custom-md {
+    box-shadow: 0 4px 6px -1px hsla(0,0%,0%,0.1), 0 2px 4px -2px hsla(0,0%,0%,0.06);
+  }
+  
+  .shadow-custom-lg {
+    box-shadow: 0 10px 15px -3px hsla(0,0%,0%,0.1), 0 4px 6px -4px hsla(0,0%,0%,0.1);
+  }
+}
